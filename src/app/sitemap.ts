@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://kanban-cloud-685823552970.asia-south1.run.app'
+  const baseUrl = (process.env.NEXTAUTH_URL || 'https://kanban-cloud-7nub.onrender.com').replace(/\/$/, '')
 
   return [
     {
